@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024" width="1536" height="1024" role="img" aria-label="$500 flip challenge: grow a $500 account and win a BMW M4 Competition">
+<defs>
+<radialGradient id="bg" cx="22%" cy="8%" r="110%"><stop offset="0" stop-color="#8a2a40"/><stop offset=".45" stop-color="#4a1220"/><stop offset="1" stop-color="#220610"/></radialGradient>
+<radialGradient id="glowA" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f0bcc5" stop-opacity=".55"/><stop offset="1" stop-color="#f0bcc5" stop-opacity="0"/></radialGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity=".05"/></linearGradient>
+<linearGradient id="path" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#c97a88"/><stop offset="1" stop-color="#ffe3e6"/></linearGradient>
+<linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbeff0"/><stop offset=".5" stop-color="#e9b9c1"/><stop offset="1" stop-color="#8a2a40"/></linearGradient>
+<linearGradient id="win" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a1220"/><stop offset="1" stop-color="#7a2236"/></linearGradient>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="blur6"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="26" stdDeviation="22" flood-color="#14030a" flood-opacity=".6"/></filter>
+</defs>
+<rect width="1536" height="1024" fill="url(#bg)"/>
+<circle cx="1180" cy="330" r="360" fill="url(#glowA)" opacity=".7"/>
+<circle cx="170" cy="900" r="300" fill="#c97a88" opacity=".16" filter="url(#blur30)"/>
+<!-- faint candles -->
+<g opacity=".14" stroke="#fbeff0" fill="#fbeff0">
+<path d="M0 760H1536M0 600H1536M0 440H1536M0 280H1536" fill="none" stroke-dasharray="3 9"/>
+<g stroke-width="2"><path d="M120 620V740M180 590V700M240 640V760M300 560V690M360 600V720M420 520V650M480 560V670M540 500V630M600 530V640M660 470V600M720 500V610M780 440V570M840 470V590M900 400V540M960 430V550M1020 360V500M1080 390V510M1140 330V470M1200 360V480M1260 300V440M1320 330V450M1380 270V410"/></g>
+<g><rect x="113" y="650" width="14" height="60" rx="3"/><rect x="233" y="660" width="14" height="70" rx="3"/><rect x="353" y="630" width="14" height="60" rx="3"/><rect x="473" y="590" width="14" height="60" rx="3"/><rect x="593" y="560" width="14" height="50" rx="3"/><rect x="713" y="530" width="14" height="50" rx="3"/><rect x="833" y="500" width="14" height="60" rx="3"/><rect x="953" y="460" width="14" height="60" rx="3"/><rect x="1073" y="420" width="14" height="60" rx="3"/><rect x="1193" y="390" width="14" height="60" rx="3"/><rect x="1313" y="360" width="14" height="60" rx="3"/></g>
+</g>
+<!-- top pill -->
+<g transform="translate(96 92)"><rect width="420" height="62" rx="31" fill="url(#glass)" stroke="#fbeff0" stroke-opacity=".28"/><circle cx="34" cy="31" r="8" fill="#f0bcc5"/><circle cx="34" cy="31" r="15" fill="#f0bcc5" opacity=".25"/><text x="62" y="39" font-family="Inter,Arial,sans-serif" font-weight="700" font-size="19" letter-spacing="4.2" fill="#fbeff0">LIVE · M4 FLIP CHALLENGE</text></g>
+<!-- headline -->
+<text x="96" y="372" font-family="'Cormorant Garamond',Cardo,Georgia,serif" font-weight="500" font-size="250" fill="#fbeff0" letter-spacing="-6">$500</text>
+<g transform="translate(100 500)"><path d="M0 0H120" stroke="#f0bcc5" stroke-width="6" stroke-linecap="round"/><path d="M94 -24L126 0L94 24" fill="none" stroke="#f0bcc5" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="262" y="548" font-family="'Cormorant Garamond',Cardo,Georgia,serif" font-style="italic" font-weight="500" font-size="170" fill="#f0bcc5" letter-spacing="-3">M4.</text>
+<!-- rising path -->
+<path d="M92 800 C 260 800 340 770 430 730 S 600 690 716 652" fill="none" stroke="url(#path)" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 0" opacity=".95"/>
+<path d="M92 800 C 260 800 340 770 430 730 S 600 690 716 652" fill="none" stroke="#f0bcc5" stroke-width="22" stroke-linecap="round" opacity=".18" filter="url(#blur6)"/>
+<g fill="#fbeff0"><circle cx="430" cy="730" r="9"/><circle cx="716" cy="652" r="12" fill="#ffe3e6"/></g>
+<circle cx="92" cy="800" r="13" fill="#fbeff0"/><circle cx="92" cy="800" r="26" fill="none" stroke="#fbeff0" stroke-opacity=".4"/>
+<text x="64" y="850" font-family="Inter,Arial,sans-serif" font-weight="700" font-size="20" letter-spacing="3" fill="#fbeff0" opacity=".85">START · $500</text>
+<!-- car on glass plinth -->
+<g filter="url(#sh)"><rect x="716" y="214" width="716" height="500" rx="56" fill="url(#glass)" stroke="#fbeff0" stroke-opacity=".3"/></g>
+<ellipse cx="1074" cy="650" rx="280" ry="26" fill="#14030a" opacity=".5" filter="url(#blur6)"/>
+<g transform="translate(762 408) scale(.9)">
+ <path d="M0 232 C0 206 22 194 70 186 L168 172 C220 140 290 118 372 116 C450 114 520 130 570 156 L662 172 C694 176 712 192 714 218 L714 244 L0 244 Z" fill="url(#body)"/>
+ <path d="M250 170 C282 144 326 130 376 130 C430 128 470 138 508 160 L250 170Z" fill="url(#win)" opacity=".92"/>
+ <path d="M318 168 L330 132 M404 166 L410 130" stroke="#fbeff0" stroke-opacity=".5" stroke-width="3" fill="none"/>
+ <path d="M0 214 H714" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
+ <path d="M650 188 C684 192 704 200 710 214 L650 208Z" fill="#fff" opacity=".85"/>
+ <path d="M8 206 L40 196 L40 214 L8 220Z" fill="#c8102e" opacity=".9"/>
+ <g><circle cx="148" cy="244" r="62" fill="#220610"/><circle cx="148" cy="244" r="44" fill="#3a0e19" stroke="#e9b9c1" stroke-width="5"/><circle cx="148" cy="244" r="12" fill="#e9b9c1"/></g>
+ <g><circle cx="570" cy="244" r="62" fill="#220610"/><circle cx="570" cy="244" r="44" fill="#3a0e19" stroke="#e9b9c1" stroke-width="5"/><circle cx="570" cy="244" r="12" fill="#e9b9c1"/></g>
+</g>
+<text x="760" y="268" font-family="Inter,Arial,sans-serif" font-weight="700" font-size="19" letter-spacing="5" fill="#fbeff0" opacity=".8">THE PRIZE</text>
+<!-- bottom glass bar -->
+<g transform="translate(96 892)"><rect width="1344" height="84" rx="42" fill="url(#glass)" stroke="#fbeff0" stroke-opacity=".28"/><text x="44" y="52" font-family="Inter,Arial,sans-serif" font-weight="500" font-size="27" fill="#fbeff0">Flip a $500 account. Win a BMW M4 Competition.</text><text x="1300" y="52" text-anchor="end" font-family="Inter,Arial,sans-serif" font-weight="700" font-size="17" letter-spacing="3.4" fill="#f0bcc5">NITISHFX</text></g>
+</svg>
