@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F7F4EE">
+  <meta name="description" content="NitishFx — premium trading education, live mentorship and private learning experiences.">
+  <title>NitishFx | Trading Education & Private Mentorship</title>
+  <style>
+    :root {
+      --ivory: #F7F4EE;
+      --green: #1E3930;
+      --bronze: #A17C58;
+      --charcoal: #20201E;
+      --sand: #E5DACB;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--ivory);
+      color: var(--charcoal);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1240px; margin: auto; padding: 0 6%; }
+    header {
+      border-bottom: 1px solid #ddd5c9;
+      background: var(--ivory);
+    }
+    nav {
+      min-height: 86px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .logo { font-size: 25px; font-weight: 800; letter-spacing: -1.5px; }
+    .logo span { color: var(--bronze); }
+    .navlinks { display: flex; gap: 28px; font-size: 13px; }
+    .btn {
+      display: inline-block;
+      padding: 16px 25px;
+      background: var(--green);
+      color: white;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .06em;
+      transition: opacity .2s;
+    }
+    .btn:hover { opacity: .85; }
+    .btn.outline {
+      color: var(--green);
+      background: transparent;
+      border: 1px solid var(--green);
+    }
+    .hero { padding: 115px 0 125px; }
+    .eyebrow {
+      color: var(--bronze);
+      font-size: 11px;
+      letter-spacing: .2em;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    h1, h2, h3 { font-weight: 500; }
+    h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(58px, 8vw, 112px);
+      letter-spacing: -.065em;
+      line-height: 1.03;
+      margin: 25px 0;
+    }
+    h1 em { color: var(--green); font-weight: 400; }
+    .lead { max-width: 580px; color: #62645f; line-height: 1.9; }
+    .actions { display: flex; gap: 12px; margin-top: 32px; flex-wrap: wrap; }
+    .strip {
+      background: var(--green);
+      color: white;
+      padding: 25px 0;
+      text-align: center;
+      letter-spacing: .2em;
+      font-size: 11px;
+    }
+    section { padding: 100px 0; }
+    .section-title {
+      font-family: Georgia, serif;
+      font-size: clamp(38px, 5vw, 65px);
+      line-height: 1.15;
+      letter-spacing: -.04em;
+      margin: 20px 0 45px;
+    }
+    .programs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .program {
+      padding: 34px;
+      min-height: 250px;
+      background: #fffdf9;
+      border: 1px solid #e5dfd5;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .program small { color: var(--bronze); letter-spacing: .12em; }
+    .program h3 { font-family: Georgia, serif; font-size: 29px; margin-bottom: 10px; }
+    .program p { color: #686963; line-height: 1.7; font-size: 14px; }
+    .program .arrow { color: var(--green); font-size: 24px; align-self: flex-end; }
+    .feature { background: var(--sand); }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 65px;
+      align-items: center;
+    }
+    .art {
+      background: var(--green);
+      min-height: 390px;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Georgia, serif;
+      font-size: clamp(42px, 6vw, 75px);
+      letter-spacing: -.06em;
+    }
+    .private { background: var(--green); color: white; }
+    .private .lead { color: #d7ded8; }
+    .private .btn { background: var(--ivory); color: var(--green); }
+    footer { padding: 35px 0; font-size: 12px; color: #777; }
+    @media (max-width: 800px) {
+      .navlinks { display: none; }
+      .hero { padding: 75px 0; }
+      section { padding: 65px 0; }
+      .programs { grid-template-columns: 1fr; }
+      .feature-grid { grid-template-columns: 1fr; gap: 30px; }
+      .art { min-height: 250px; }
+      .program { min-height: 210px; }
+    }
+    @media (max-width: 430px) {
+      .logo { font-size: 21px; }
+      nav > .btn { padding: 12px; font-size: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <a class="logo" href="#">NITISHFX<span>.</span></a>
+      <div class="navlinks">
+        <a href="#programs">Programs</a>
+        <a href="#elite-x">Elite X</a>
+        <a href="#private">Private Mentorship</a>
+      </div>
+      <a class="btn" href="#programs">EXPLORE PROGRAMS ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero container">
+      <div class="eyebrow">The NitishFx Education Ecosystem</div>
+      <h1>Trade with<br><em>perspective.</em></h1>
+      <p class="lead">
+        A considered approach to trading education.
+        From foundational learning to private mentorship,
+        discover an experience built around independent thinking
+        and disciplined execution.
+      </p>
+      <div class="actions">
+        <a class="btn" href="#private">PRIVATE MENTORSHIP ↗</a>
+        <a class="btn outline" href="#programs">EXPLORE PROGRAMS</a>
+      </div>
+    </div>
+
+    <div class="strip">LEARN &nbsp; · &nbsp; ANALYSE &nbsp; · &nbsp; EXECUTE</div>
+
+    <section id="programs" class="container">
+      <div class="eyebrow">01 / Our Ecosystem</div>
+      <h2 class="section-title">Different paths.<br>One philosophy.</h2>
+      <div class="programs">
+        <article class="program">
+          <small>01 / FREE VIP</small>
+          <div><h3>Sniper Spread</h3><p>Market insights and trading community access.</p></div>
+          <span class="arrow">↗</span>
+        </article>
+        <article class="program">
+          <small>02 / FREE RECORDED CLASSES</small>
+          <div><h3>Elite Basic</h3><p>Build your foundation with accessible recorded lessons.</p></div>
+          <span class="arrow">↗</span>
+        </article>
+        <article class="program">
+          <small>03 / PERSONAL SESSIONS</small>
+          <div><h3>Private 1-on-1 Calls</h3><p>Dedicated conversations and focused learning support.</p></div>
+          <span class="arrow">↗</span>
+        </article>
+        <article class="program">
+          <small>04 / LIVE MENTORSHIP</small>
+          <div><h3>Elite X</h3><p>Structured live education covering market analysis, execution and trading discipline.</p></div>
+          <span class="arrow">↗</span>
+        </article>
+        <article class="program">
+          <small>05 / BY APPLICATION</small>
+          <div><h3>Private Mentorship</h3><p>Personalized education for HNIs, professionals and serious market participants.</p></div>
+          <span class="arrow">↗</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="elite-x" class="feature">
+      <div class="container feature-grid">
+        <div>
+          <div class="eyebrow">02 / Live Mentorship</div>
+          <h2 class="section-title">A higher standard<br>of learning.</h2>
+          <p class="lead">Elite X combines market structure, liquidity, price action and practical execution into a focused live mentorship experience.</p>
+          <div class="actions"><a class="btn" href="#programs">EXPLORE ELITE X ↗</a></div>
+        </div>
+        <div class="art">ELITE X</div>
+      </div>
+    </section>
+
+    <section id="private" class="private">
+      <div class="container">
+        <div class="eyebrow" style="color:#d7b895">03 / Private Access</div>
+        <h2 class="section-title">Education should be<br>as individual as your ambition.</h2>
+        <p class="lead">A personalized mentorship experience for individuals who value privacy, expertise and direct guidance.</p>
+        <div class="actions"><a class="btn" href="mailto:contact@nitishfx.com?subject=Private%20Mentorship%20Enquiry">REQUEST PRIVATE ACCESS ↗</a></div>
+        <p style="font-size:12px;color:#d7ded8;margin-top:22px">Prototype contact address — verify before publishing.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    © 2026 NITISHFX. ALL RIGHTS RESERVED.
+  </footer>
+</body>
+</html>
