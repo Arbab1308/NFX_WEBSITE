@@ -1,0 +1,8 @@
+.wrangler/
+.claude/
+.dev.vars
+.env*
+node_modules/
+*.zip
+*mockups/
+PROJECT_MEMORY.md

@@ -1,0 +1,12 @@
+(()=>{
+ const concepts={
+  smc:['SMC / STRUCTURE & LIQUIDITY','Read what surrounds the entry.','I use structure and liquidity as part of the wider market context: where price has moved, what it may test, and which areas deserve attention before I plan an entry.','Its role in my process: context and preparation.'],
+  mmxm:['MMXM / A CONNECTED MARKET NARRATIVE','Look at the sequence.','I bring MMXM into the mix when working through the progression of a price move. The purpose is to connect what has happened with the scenario I am considering, rather than treating one isolated candle as the whole story.','Its role in my process: organising the scenario.'],
+  ict:['ICT / CONTEXT & TIMING','Ask why this area matters now.','I draw on ICT concepts alongside the rest of my analysis. I use the relevant ideas to question the context, liquidity and timing of a setup, then look for the chart to support the plan.','Its role in my process: refining the questions.'],
+  msnr:['MSNR / LEVELS & REACTIONS','Give the level a reason.','MSNR is one part of how I study meaningful areas and price reactions. It sits alongside structure, liquidity and the wider narrative when I decide which levels deserve attention.','Its role in my process: evaluating areas of interest.'],
+  pa:['PRICE ACTION / THE CHART IN FRONT OF YOU','Let price have the final say.','The response at a level matters. I watch the behaviour of price and use confirmation and invalidation to assess whether the original idea still makes sense. A concept never replaces what is happening on the chart.','Its role in my process: response, confirmation and invalidation.']
+ };
+ const buttons=document.querySelectorAll('[data-concept]');
+ buttons.forEach(button=>button.addEventListener('click',()=>{const data=concepts[button.dataset.concept];if(!data)return;buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));['conceptEyebrow','conceptTitle','conceptDescription','conceptRole'].forEach((id,i)=>document.getElementById(id).textContent=data[i]);}));
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver'in window){const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('about-visible');observer.unobserve(e.target);}});},{threshold:.08});document.querySelectorAll('.about-reveal').forEach((e,i)=>{if(e.getBoundingClientRect().top>innerHeight){e.classList.add('about-pending');e.style.transitionDelay=(i%3)*60+'ms';observer.observe(e);}});}
+})();

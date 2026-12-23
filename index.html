@@ -1,238 +1,227 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#F7F4EE">
+  <meta name="theme-color" content="#fbfaf7">
   <meta name="description" content="NitishFx — premium trading education, live mentorship and private learning experiences.">
-  <title>NitishFx | Trading Education & Private Mentorship</title>
-  <style>
-    :root {
-      --ivory: #F7F4EE;
-      --green: #1E3930;
-      --bronze: #A17C58;
-      --charcoal: #20201E;
-      --sand: #E5DACB;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      background: var(--ivory);
-      color: var(--charcoal);
-      font-family: Arial, Helvetica, sans-serif;
-    }
-    a { color: inherit; text-decoration: none; }
-    .container { max-width: 1240px; margin: auto; padding: 0 6%; }
-    header {
-      border-bottom: 1px solid #ddd5c9;
-      background: var(--ivory);
-    }
-    nav {
-      min-height: 86px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-    }
-    .logo { font-size: 25px; font-weight: 800; letter-spacing: -1.5px; }
-    .logo span { color: var(--bronze); }
-    .navlinks { display: flex; gap: 28px; font-size: 13px; }
-    .btn {
-      display: inline-block;
-      padding: 16px 25px;
-      background: var(--green);
-      color: white;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: .06em;
-      transition: opacity .2s;
-    }
-    .btn:hover { opacity: .85; }
-    .btn.outline {
-      color: var(--green);
-      background: transparent;
-      border: 1px solid var(--green);
-    }
-    .hero { padding: 115px 0 125px; }
-    .eyebrow {
-      color: var(--bronze);
-      font-size: 11px;
-      letter-spacing: .2em;
-      font-weight: 700;
-      text-transform: uppercase;
-    }
-    h1, h2, h3 { font-weight: 500; }
-    h1 {
-      font-family: Georgia, serif;
-      font-size: clamp(58px, 8vw, 112px);
-      letter-spacing: -.065em;
-      line-height: 1.03;
-      margin: 25px 0;
-    }
-    h1 em { color: var(--green); font-weight: 400; }
-    .lead { max-width: 580px; color: #62645f; line-height: 1.9; }
-    .actions { display: flex; gap: 12px; margin-top: 32px; flex-wrap: wrap; }
-    .strip {
-      background: var(--green);
-      color: white;
-      padding: 25px 0;
-      text-align: center;
-      letter-spacing: .2em;
-      font-size: 11px;
-    }
-    section { padding: 100px 0; }
-    .section-title {
-      font-family: Georgia, serif;
-      font-size: clamp(38px, 5vw, 65px);
-      line-height: 1.15;
-      letter-spacing: -.04em;
-      margin: 20px 0 45px;
-    }
-    .programs {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
-    }
-    .program {
-      padding: 34px;
-      min-height: 250px;
-      background: #fffdf9;
-      border: 1px solid #e5dfd5;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-    .program small { color: var(--bronze); letter-spacing: .12em; }
-    .program h3 { font-family: Georgia, serif; font-size: 29px; margin-bottom: 10px; }
-    .program p { color: #686963; line-height: 1.7; font-size: 14px; }
-    .program .arrow { color: var(--green); font-size: 24px; align-self: flex-end; }
-    .feature { background: var(--sand); }
-    .feature-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 65px;
-      align-items: center;
-    }
-    .art {
-      background: var(--green);
-      min-height: 390px;
-      color: white;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: Georgia, serif;
-      font-size: clamp(42px, 6vw, 75px);
-      letter-spacing: -.06em;
-    }
-    .private { background: var(--green); color: white; }
-    .private .lead { color: #d7ded8; }
-    .private .btn { background: var(--ivory); color: var(--green); }
-    footer { padding: 35px 0; font-size: 12px; color: #777; }
-    @media (max-width: 800px) {
-      .navlinks { display: none; }
-      .hero { padding: 75px 0; }
-      section { padding: 65px 0; }
-      .programs { grid-template-columns: 1fr; }
-      .feature-grid { grid-template-columns: 1fr; gap: 30px; }
-      .art { min-height: 250px; }
-      .program { min-height: 210px; }
-    }
-    @media (max-width: 430px) {
-      .logo { font-size: 21px; }
-      nav > .btn { padding: 12px; font-size: 10px; }
-    }
-  </style>
+  <title>NitishFx | Trading Education &amp; Private Mentorship</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%236b1f2e'/%3E%3Cpath d='M16 5v22' stroke='%23fbfaf7' stroke-width='2'/%3E%3Crect x='11' y='10' width='10' height='12' rx='1.5' fill='%23fbfaf7'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&amp;family=Figtree:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;1,400&amp;display=swap">
+  <link rel="stylesheet" href="/assets/css/nfx.css?v=24">
+  <script src="/assets/js/nfx-menu.js?v=1" defer></script>
 </head>
 <body>
-  <header>
-    <nav class="container">
-      <a class="logo" href="#">NITISHFX<span>.</span></a>
-      <div class="navlinks">
-        <a href="#programs">Programs</a>
-        <a href="#elite-x">Elite X</a>
-        <a href="#private">Private Mentorship</a>
-      </div>
-      <a class="btn" href="#programs">EXPLORE PROGRAMS ↗</a>
-    </nav>
-  </header>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ticker"><span>SMC</span><span>MMXM</span><span>ICT</span><span>MSNR</span><span>PA</span><span>OLC</span></div>
 
-  <main>
-    <div class="hero container">
-      <div class="eyebrow">The NitishFx Education Ecosystem</div>
-      <h1>Trade with<br><em>perspective.</em></h1>
-      <p class="lead">
-        A considered approach to trading education.
-        From foundational learning to private mentorship,
-        discover an experience built around independent thinking
-        and disciplined execution.
-      </p>
-      <div class="actions">
-        <a class="btn" href="#private">PRIVATE MENTORSHIP ↗</a>
-        <a class="btn outline" href="#programs">EXPLORE PROGRAMS</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/">NITISH<span>FX</span></a>
+    <nav class="site-nav nav-bar" aria-label="Main">
+        <a href="/free-access">Free Access</a>
+        <a href="/learn-from-nitishfx-team">Group Classes</a>
+        <a href="/private-mentorship">Private Coaching</a>
+        <a href="/elite-circle">Elite Circle</a>
+        <a href="/about">About</a>
+        <a href="/rewards">Rewards</a>
+        <a href="/cashback">Cashback</a>
+    </nav>
+    <a class="btn btn-secondary btn-sm" href="https://wa.me/917011087210" target="_blank" rel="noopener noreferrer">Contact<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
+    <details class="menu">
+      <summary class="btn btn-primary btn-sm">Menu</summary>
+      <nav class="site-nav" aria-label="Menu">
+        <a href="/free-access">Free Access</a>
+        <a href="/learn-from-nitishfx-team">Group Classes</a>
+        <a href="/private-mentorship">Private Coaching</a>
+        <a href="/elite-circle">Elite Circle</a>
+        <a href="/about">About</a>
+        <a href="/rewards">Rewards</a>
+        <a href="/cashback">Cashback</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<main id="main">
+  <section class="wrap home-hero">
+    <div class="grid split wide-left">
+      <div class="stack">
+        <div class="eyebrow">Trading education by NitishFx</div>
+        <h1><em>Read the chart.</em><br><span>Find your edge.</span></h1>
+        <p class="text-xl measure">Learn to read market structure, plan entries, and define risk before you trade.</p>
+        <div class="row">
+          <a class="btn btn-primary" href="/free-access">Explore Free Access<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
+          <a class="btn btn-secondary" href="#programs">View Programs<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <svg class="hero-chart" viewBox="0 -70 640 400" fill="none" aria-hidden="true">
+            <path d="M0 -22H640" stroke="#c98b96" stroke-width="1.3" stroke-dasharray="5 5"/><text x="640" y="-32" text-anchor="end" font-family="DM Mono,monospace" font-size="14" fill="#8b4555">TP</text>
+            <path d="M0 155H640" stroke="#c98b96" stroke-width="1.3" stroke-dasharray="5 5"/><text x="640" y="145" text-anchor="end" font-family="DM Mono,monospace" font-size="14" fill="#8b4555">ENTRY</text>
+            <path d="M0 290H640" stroke="#c98b96" stroke-width="1.3" stroke-dasharray="5 5"/><text x="640" y="280" text-anchor="end" font-family="DM Mono,monospace" font-size="14" fill="#8b4555">SL</text>
+            <path d="M50 185V215M50 290V318" stroke="#c98b96" stroke-width="1.6"/>
+            <rect x="34.0" y="215" width="32" height="75" rx="1.5" fill="#f8ebec" stroke="#c98b96" stroke-width="1.6"/>
+            <path d="M128 225V255M128 310V330" stroke="#c98b96" stroke-width="1.6"/>
+            <rect x="112.0" y="255" width="32" height="55" rx="1.5" fill="#f8ebec" stroke="#c98b96" stroke-width="1.6"/>
+            <path d="M206 178V205M206 272V300" stroke="#c98b96" stroke-width="1.6"/>
+            <rect x="190.0" y="205" width="32" height="67" rx="1.5" fill="#f8ebec" stroke="#c98b96" stroke-width="1.6"/>
+            <path d="M284 112V150M284 225V252" stroke="#6b1f2e" stroke-width="1.6"/>
+            <rect x="268.0" y="150" width="32" height="75" rx="1.5" fill="#f0d3d7" stroke="#6b1f2e" stroke-width="1.6"/>
+            <path d="M362 62V92M362 178V205" stroke="#6b1f2e" stroke-width="1.6"/>
+            <rect x="346.0" y="92" width="32" height="86" rx="1.5" fill="#f0d3d7" stroke="#6b1f2e" stroke-width="1.6"/>
+            <path d="M440 0V30M440 122V150" stroke="#6b1f2e" stroke-width="1.6"/>
+            <rect x="424.0" y="30" width="32" height="92" rx="1.5" fill="#f0d3d7" stroke="#6b1f2e" stroke-width="1.6"/>
+            <path d="M518 -60V-30M518 56V80" stroke="#c98b96" stroke-width="1.6"/>
+            <rect x="502.0" y="-30" width="32" height="86" rx="1.5" fill="#f8ebec" stroke="#c98b96" stroke-width="1.6"/>
+        </svg>
+        <div class="card card-tint challenge">
+          <img src="/assets/images/m4-organic.webp?v=2" width="1080" height="580" alt="Blue BMW M4 parked under trees">
+          <div class="stack">
+            <div class="eyebrow">Live challenge</div>
+            <div class="challenge-line">$500 → M4</div>
+            <p>We’re flipping $500 to buy our BMW&nbsp;M4.</p>
+          </div>
+        </div>
       </div>
     </div>
+  </section>
 
-    <div class="strip">LEARN &nbsp; · &nbsp; ANALYSE &nbsp; · &nbsp; EXECUTE</div>
-
-    <section id="programs" class="container">
-      <div class="eyebrow">01 / Our Ecosystem</div>
-      <h2 class="section-title">Different paths.<br>One philosophy.</h2>
-      <div class="programs">
-        <article class="program">
-          <small>01 / FREE VIP</small>
-          <div><h3>Sniper Spread</h3><p>Market insights and trading community access.</p></div>
-          <span class="arrow">↗</span>
-        </article>
-        <article class="program">
-          <small>02 / FREE RECORDED CLASSES</small>
-          <div><h3>Elite Basic</h3><p>Build your foundation with accessible recorded lessons.</p></div>
-          <span class="arrow">↗</span>
-        </article>
-        <article class="program">
-          <small>03 / PERSONAL SESSIONS</small>
-          <div><h3>Private 1-on-1 Calls</h3><p>Dedicated conversations and focused learning support.</p></div>
-          <span class="arrow">↗</span>
-        </article>
-        <article class="program">
-          <small>04 / LIVE MENTORSHIP</small>
-          <div><h3>Elite X</h3><p>Structured live education covering market analysis, execution and trading discipline.</p></div>
-          <span class="arrow">↗</span>
-        </article>
-        <article class="program">
-          <small>05 / BY APPLICATION</small>
-          <div><h3>Private Mentorship</h3><p>Personalized education for HNIs, professionals and serious market participants.</p></div>
-          <span class="arrow">↗</span>
-        </article>
+  <section class="wrap home-free">
+    <div class="grid split wide-right">
+      <div class="stack">
+        <h2>Start with <em>Free Access</em></h2>
+        <p class="text-lg">Explore market analysis and trading education without a membership fee.</p>
       </div>
-    </section>
-
-    <section id="elite-x" class="feature">
-      <div class="container feature-grid">
+      <div class="vip-row">
         <div>
-          <div class="eyebrow">02 / Live Mentorship</div>
-          <h2 class="section-title">A higher standard<br>of learning.</h2>
-          <p class="lead">Elite X combines market structure, liquidity, price action and practical execution into a focused live mentorship experience.</p>
-          <div class="actions"><a class="btn" href="#programs">EXPLORE ELITE X ↗</a></div>
+          <h3>Free VIP</h3>
+          <p class="text-lg">Market analysis and trading insights.</p>
         </div>
-        <div class="art">ELITE X</div>
+        <a class="btn btn-primary" href="/free-access">Explore VIP Access<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section id="private" class="private">
-      <div class="container">
-        <div class="eyebrow" style="color:#d7b895">03 / Private Access</div>
-        <h2 class="section-title">Education should be<br>as individual as your ambition.</h2>
-        <p class="lead">A personalized mentorship experience for individuals who value privacy, expertise and direct guidance.</p>
-        <div class="actions"><a class="btn" href="mailto:contact@nitishfx.com?subject=Private%20Mentorship%20Enquiry">REQUEST PRIVATE ACCESS ↗</a></div>
-        <p style="font-size:12px;color:#d7ded8;margin-top:22px">Prototype contact address — verify before publishing.</p>
+  <section class="wrap home-elite">
+    <div class="elite">
+      <img class="elite-ring" src="/assets/images/candle-ring.svg" width="760" height="760" alt="">
+      <div class="stack elite-copy">
+        <div class="elite-intro">
+          <svg viewBox="0 0 64 54" width="48" fill="none" stroke="#fbe9dc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 17L15 41H49L55 17L42 27L32 9L22 27Z"/><path d="M16 48H48"/><circle cx="9" cy="13" r="3"/><circle cx="32" cy="5" r="3"/><circle cx="55" cy="13" r="3"/></svg>
+          <div class="eyebrow on-dark">Introducing</div>
+        </div>
+        <h2><em>Elite Circle</em></h2>
+        <p class="text-xl">A private community for serious traders with the right mindset.</p>
+        <div class="elite-status">
+          <span class="pill"><svg viewBox="0 0 16 18" width="13" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="8" width="12" height="8.5" rx="1.5" fill="currentColor"/><path d="M4.7 8V5.2a3.3 3.3 0 0 1 6.6 0V8"/></svg>Invites only</span>
+          <span class="soon">Coming soon</span>
+        </div>
+        <a class="btn btn-light" href="/elite-circle">See Elite Circle<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
-  <footer class="container">
-    © 2026 NITISHFX. ALL RIGHTS RESERVED.
-  </footer>
+  <section class="wrap home-flip" id="challenge">
+    <div class="flip grid split wide-left">
+      <div class="stack">
+        <div class="eyebrow on-dark">Live challenge</div>
+        <h2>M4 Flip Challenge</h2>
+        <div class="flip-tag">We’re flipping $500 to buy our BMW&nbsp;M4.</div>
+        <p>NitishFx is flipping a $500 account live with our community. The goal: this exact M4. Join our Free VIP to follow the challenge.</p>
+        <div class="row"><a class="btn btn-light" href="https://t.me/NitishFxEliteXBot" target="_blank" rel="noopener noreferrer">Join the challenge<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a></div>
+        <p class="flip-note">BMW and M4 are trademarks of their owner; NitishFx is not affiliated with BMW.</p>
+      </div>
+      <div class="flip-visual">
+        <svg viewBox="0 0 640 470" role="img" aria-label="The blue BMW M4 we are flipping $500 to buy, with a chart rising from $500 to M4">
+          <g fill="none" stroke-width="1.6">
+            <path d="M30 280V300M30 358V378" stroke="#a35a68"/><rect x="17" y="300" width="26" height="58" rx="1.5" fill="none" stroke="#a35a68"/>
+            <path d="M92 296V316M92 360V380" stroke="#a35a68"/><rect x="79" y="316" width="26" height="44" rx="1.5" fill="none" stroke="#a35a68"/>
+            <path d="M154 248V268M154 328V348" stroke="#a35a68"/><rect x="141" y="268" width="26" height="60" rx="1.5" fill="none" stroke="#a35a68"/>
+            <path d="M216 202V222M216 288V308" stroke="#c98b96"/><rect x="203" y="222" width="26" height="66" rx="1.5" fill="#8a3242" stroke="#c98b96"/>
+            <path d="M278 216V236M278 284V304" stroke="#c98b96"/><rect x="265" y="236" width="26" height="48" rx="1.5" fill="#8a3242" stroke="#c98b96"/>
+            <path d="M340 150V170M340 242V262" stroke="#c98b96"/><rect x="327" y="170" width="26" height="72" rx="1.5" fill="#8a3242" stroke="#c98b96"/>
+            <path d="M402 102V122M402 192V212" stroke="#c98b96"/><rect x="389" y="122" width="26" height="70" rx="1.5" fill="#8a3242" stroke="#c98b96"/>
+            <path d="M464 116V136M464 182V202" stroke="#c98b96"/><rect x="451" y="136" width="26" height="46" rx="1.5" fill="#8a3242" stroke="#c98b96"/>
+            <path d="M526 50V70M526 142V162" stroke="#c98b96"/><rect x="513" y="70" width="26" height="72" rx="1.5" fill="#8a3242" stroke="#c98b96"/>
+            <path d="M588 4V24M588 94V114" stroke="#c98b96"/><rect x="575" y="24" width="26" height="70" rx="1.5" fill="#8a3242" stroke="#c98b96"/>
+          </g>
+          <g stroke="#c98b96" stroke-width="1.3" stroke-dasharray="5 5"><path d="M0 14H640"/><path d="M0 250H640"/></g>
+          <image href="/assets/images/m4-banner-scene.webp" x="-57" y="60" width="808" height="482"/>
+          <text class="flip-level" x="0" y="4">TP</text>
+          <text class="flip-level" x="0" y="272">ENTRY</text>
+          <text class="flip-start" x="-3" y="216">$500</text>
+          <text class="flip-m4" x="626" y="246" text-anchor="end">M4</text>
+          <image href="/assets/images/m4-banner-car.webp" x="-57" y="60" width="808" height="482"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap programs" id="programs">
+    <div class="stack programs-head">
+      <h2>Trading <em>Programs</em></h2>
+      <p class="measure">Group classes with the GOAT NFX Team or one-on-one coaching with GOAT NitishFx.</p>
+    </div>
+    <div class="grid cols-2">
+      <article class="card card-tint program">
+        <div class="stack">
+          <div class="eyebrow">Live group classes</div>
+          <h3>Learn from the GOAT NFX Team</h3>
+          <p>Five live classes covering market structure, OLC, and risk, including doubt-clearing.</p>
+        </div>
+        <div class="program-foot">
+          <div>
+            <div class="eyebrow quiet">Batch fee</div>
+            <div class="price">$253.37 <small>USD</small></div>
+          </div>
+          <a class="btn btn-primary" href="/learn-from-nitishfx-team">Explore Group Classes<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
+        </div>
+      </article>
+      <article class="card program">
+        <div class="stack">
+          <div class="eyebrow">One-on-one</div>
+          <h3>Private Coaching</h3>
+          <p>Learn directly from <strong>GOAT NitishFx</strong> through one-on-one classes and personal chart reviews.</p>
+        </div>
+        <div class="program-foot">
+          <div>
+            <div class="eyebrow quiet">Coaching fee</div>
+            <div class="price">$3,700 <small>USD</small></div>
+            <p class="text-sm">Apply for your plan. Our team will follow up.</p>
+          </div>
+          <a class="btn btn-secondary" href="/private-mentorship">Explore Private Coaching<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="wrap">
+    <div class="footer-cta">
+      <div>
+        <h2>Contact</h2>
+        <p class="text-lg">For help choosing a program or getting access, speak with the NitishFx team.</p>
+      </div>
+      <div class="row">
+        <a class="btn btn-light" href="https://wa.me/917011087210" target="_blank" rel="noopener noreferrer">WhatsApp Support<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
+        <a class="btn btn-dark" href="mailto:support@nitishfx.com">Email Support<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-base">
+      <div class="footer-brand"><strong>GOAT | NitishFx.</strong><span>Trading education and coaching.</span></div>
+      <nav aria-label="Social channels">
+        <a href="/about">About GOAT | NFX</a>
+        <a href="https://instagram.com/nitishfx_" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://x.com/nitishfx69" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+        <a href="https://wa.me/917011087210" target="_blank" rel="noopener noreferrer">WhatsApp Support</a>
+      </nav>
+    </div>
+    <p class="risk">Education only. No profit is guaranteed. Leveraged trading carries substantial risk of financial loss. © 2026 GOAT | NitishFx.</p>
+  </div>
+</footer>
 </body>
 </html>
