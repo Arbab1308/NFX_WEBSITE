@@ -529,6 +529,27 @@ tbody th { font-weight: 500; }
   .site-header .btn svg { display: none; }
   h1 { font-size: 44px; }
 }
+/* Coming Soon pages: one screen, nothing to scroll to */
+.page-soon { display: flex; flex-direction: column; height: 100vh; height: 100dvh; overflow: hidden; }
+.page-soon main { flex: 1; min-height: 0; }
+.page-soon .circle { height: 100%; min-height: 0; }
+.page-soon .circle-ring { --ring: clamp(740px, 100dvh - 75px, 900px); width: var(--ring); height: var(--ring); margin: calc(var(--ring) / -2) 0 0 calc(var(--ring) / -2); }
+@media (max-width: 700px) {
+  .page-soon .circle { padding-bottom: 96px; } /* room for the dock */
+  .page-soon .circle-ring { top: calc(50% - 38px); }
+}
+@media (max-height: 640px) {
+  .page-soon .circle-copy { gap: 10px; }
+  .page-soon .circle-copy > svg { width: 52px; }
+  .page-soon .circle h1 { margin-top: 0; font-size: 54px; }
+  .page-soon .circle p { font-size: 17px; }
+  .page-soon .circle-soon { margin-top: 2px; font-size: 30px; }
+}
+@media (max-height: 520px) {
+  .page-soon .circle-copy > svg, .page-soon .pill { display: none; }
+  .page-soon .circle p { max-width: none; }
+}
+@media (max-height: 340px) { .page-soon { height: auto; overflow: auto; } } /* extreme zoom: never trap content */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .site-header, .nav-bar a, .nav-bar a::before, .nav-bar, .nav-bar svg { transition: none; }
