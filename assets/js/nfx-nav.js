@@ -12,3 +12,10 @@ if (header) {
   // Keyboard users always see the link they are on.
   header.addEventListener('focusin', (e) => { if (e.target.matches(':focus-visible')) header.classList.remove('is-hidden'); });
 }
+
+// Private checkout: its status line sits above the quote, so bring results (receipt sent, error, expired) into view.
+const quoteStatus = document.getElementById('quoteStatus');
+if (quoteStatus) new MutationObserver(() => {
+  const r = quoteStatus.getBoundingClientRect();
+  if ((r.top < 0 || r.bottom > innerHeight) && !/^Cop(y|ied)/.test(quoteStatus.textContent)) quoteStatus.scrollIntoView({ block: 'center' });
+}).observe(quoteStatus, { childList: true });
